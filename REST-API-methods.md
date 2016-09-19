@@ -8,3 +8,7 @@ Parameters:
 
 * email
 * password
+
+Response:
+
+User object with api_token
