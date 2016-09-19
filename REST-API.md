@@ -102,9 +102,37 @@ DELETE `/lessons/{lesson_id}`
 
 ### Create exercise
 
+POST `/api/lessons/{lesson_id}/exercises`
+
+* api_token - string, required
+* question - string, required
+* answer - string, required
+
+response: exercise object
+
+
+
 ### Fetch exercise
 
+GET `/api/exercises/{exercise_id}`
+
+* api_token - string, required
+
+response: exercise object
+
+
+
+
 ### Fetch exercises of lesson
+
+GET `/api/lessons/{lesson_id}/exercises`
+
+* api_token - string, required
+
+response: exercises collection
+
+
+
 
 ### Update exercise
 
