@@ -12,3 +12,18 @@ Parameters:
 Response:
 
 User object with api_token
+
+***
+
+# User login
+
+POST `/api/login` 
+
+Parameters:
+
+* email
+* password
+
+Response:
+
+User object with api_token
