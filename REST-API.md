@@ -88,11 +88,17 @@ PATCH `/api/lessons/{lesson_id}`
 * name - string, optional
 * visibility - string, optional, 'public' or 'private'
 
-
+response: lesson object
 
 
 
 ### Delete lesson
+
+DELETE `/lessons/{lesson_id}`
+
+* api_token - string, required
+
+
 
 ### Create exercise
 
