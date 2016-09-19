@@ -1,4 +1,4 @@
-# User signup
+## User signup
 
 POST `/api/signup` 
 
@@ -13,7 +13,7 @@ User object with api_token
 
 ***
 
-# User login
+## User login
 
 POST `/api/login` 
 
