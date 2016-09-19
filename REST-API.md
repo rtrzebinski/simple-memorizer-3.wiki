@@ -32,14 +32,11 @@ User object with api_token
 
 POST `/api/lessons`
 
-Headers:
-
-
-
 Parameters:
 
+* api_token - string, required
 * name - string, required
 * visibility - string, required, 'public' or 'private'
 
-
+Response: lesson object
 
