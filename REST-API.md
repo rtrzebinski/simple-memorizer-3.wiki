@@ -53,6 +53,14 @@ Response: lesson object
 ### Update lesson
 
 ### Delete lesson
-### 
+
+### CreateExercise
+### FetchExercise
+### FetchExercisesOfLesson
+### UpdateExercise
+### DeleteExercise
+### FetchRandomExerciseOfLesson
+### IncreaseNumberOfGoodAnswersOfUser
+### IncreaseNumberOfBadAnswersOfUser
 ### 
 ### 
