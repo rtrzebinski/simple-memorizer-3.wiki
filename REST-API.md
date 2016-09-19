@@ -32,16 +32,6 @@ response: lesson object
 
 
 
-### Fetch lesson
-
-POST `/api/lessons/{lesson_id}`
-
-* api_token - string, required
-
-response: lesson object
-
-
-
 ### Fetch owned lessons
 
 GET `/api/lessons/owned`
@@ -77,6 +67,15 @@ GET `/api/lessons/subscribed`
 
 response: lessons collection
 
+
+
+### Fetch lesson
+
+POST `/api/lessons/{lesson_id}`
+
+* api_token - string, required
+
+response: lesson object
 
 
 
@@ -176,4 +175,3 @@ POST `/api/exercises/{exercise_id}/increase-number-of-good-answers-of-user`
 POST `/api/exercises/{exercise_id}/increase-number-of-bad-answers-of-user`
 
 * api_token - string, required
-
