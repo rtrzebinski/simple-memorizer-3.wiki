@@ -133,13 +133,31 @@ response: exercises collection
 
 
 
-
 ### Update exercise
+
+PATCH `/api/exercises/{exercise_id}`
+
+
 
 ### Delete exercise
 
+DELETE `/api/exercises/{exercise_id}`
+
+
+
 ### Fetch random exercise of lesson
+
+GET `/api/lessons/{lesson_id}/exercises/random`
+
+
 
 ### Increase number of good answers of user
 
+POST `/api/exercises/{exercise_id}/increase-number-of-good-answers-of-user`
+
+
+
 ### Increase number of bad answers of user
+
+POST `/api/exercises/{exercise_id}/increase-number-of-bad-answers-of-user`
+
