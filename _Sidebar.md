@@ -1,1 +1,1 @@
-sidebar body
+sidebar **body**
