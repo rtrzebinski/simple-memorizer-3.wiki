@@ -5,7 +5,7 @@ POST `/api/signup`
 * email - string, required
 * password - string, required
 
-Response: User object with api_token
+response: user object with api_token
 
 
 
@@ -16,7 +16,7 @@ POST `/api/login`
 * email - string, required
 * password - string, required
 
-Response: User object with api_token
+response: user object with api_token
 
 
 
@@ -28,7 +28,7 @@ POST `/api/lessons`
 * name - string, required
 * visibility - string, required, 'public' or 'private'
 
-Response: lesson object
+response: lesson object
 
 
 
@@ -38,7 +38,7 @@ POST `/api/lessons/{lesson_id}`
 
 * api_token - string, required
 
-Response: lesson object
+response: lesson object
 
 
 
