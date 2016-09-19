@@ -30,12 +30,13 @@ User object with api_token
 
 ### Create lesson
 
-
-### Create exercise
-
-POST `/lessons/{lesson_id}/exercises`
+POST `/api/lessons`
 
 Parameters:
 
-* name
-* visibility
+* name - string, required
+* visibility - string, required, 'public' or 'private'
+
+
+
+
