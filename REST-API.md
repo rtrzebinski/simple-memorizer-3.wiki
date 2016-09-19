@@ -42,3 +42,14 @@ Response: lesson object
 
 
 
+### Fetch owned lessons
+
+### Subscribe lesson
+
+### Unsubscribe lesson
+
+### Fetch subscribed lessons
+
+### Update lesson
+
+### Delete lesson
