@@ -25,3 +25,12 @@ Parameters:
 Response:
 
 User object with api_token
+
+
+
+### Create exercise
+
+POST `/lessons/{lesson_id}/exercises`
+
+Parameters:
+
