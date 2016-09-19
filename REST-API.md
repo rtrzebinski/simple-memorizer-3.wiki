@@ -137,11 +137,15 @@ response: exercises collection
 
 PATCH `/api/exercises/{exercise_id}`
 
+* api_token - string, required
+
 
 
 ### Delete exercise
 
 DELETE `/api/exercises/{exercise_id}`
+
+* api_token - string, required
 
 
 
@@ -149,15 +153,22 @@ DELETE `/api/exercises/{exercise_id}`
 
 GET `/api/lessons/{lesson_id}/exercises/random`
 
+* api_token - string, required
+
 
 
 ### Increase number of good answers of user
 
 POST `/api/exercises/{exercise_id}/increase-number-of-good-answers-of-user`
 
+* api_token - string, required
+
 
 
 ### Increase number of bad answers of user
 
 POST `/api/exercises/{exercise_id}/increase-number-of-bad-answers-of-user`
+
+* api_token - string, required
+
 
