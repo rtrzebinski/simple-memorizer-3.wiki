@@ -7,9 +7,7 @@ Parameters:
 * email - string, required
 * password - string, required
 
-Response:
-
-User object with api_token
+Response: User object with api_token
 
 
 
@@ -22,9 +20,7 @@ Parameters:
 * email - string, required
 * password - string, required
 
-Response:
-
-User object with api_token
+Response: User object with api_token
 
 
 
