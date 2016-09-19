@@ -55,9 +55,30 @@ response: lessons collection
 
 ### Subscribe lesson
 
+POST `/api/lessons/{lesson_id}/user`
+
+* api_token - string, required
+
+
+
 ### Unsubscribe lesson
 
+DELETE `/api/lessons/{lesson_id}/user`
+
+* api_token - string, required
+
+
+
 ### Fetch subscribed lessons
+
+GET `/api/lessons/subscribed`
+
+* api_token - string, required
+
+response: lessons collection
+
+
+
 
 ### Update lesson
 
