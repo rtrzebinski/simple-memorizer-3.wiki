@@ -44,6 +44,15 @@ response: lesson object
 
 ### Fetch owned lessons
 
+GET `/api/lessons/owned`
+
+* api_token - string, required
+
+response: lessons collection
+
+
+
+
 ### Subscribe lesson
 
 ### Unsubscribe lesson
