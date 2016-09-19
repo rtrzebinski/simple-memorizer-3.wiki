@@ -4,8 +4,8 @@ POST `/api/signup`
 
 Parameters:
 
-* email
-* password
+* email - string, required
+* password - string, required
 
 Response:
 
@@ -19,8 +19,8 @@ POST `/api/login`
 
 Parameters:
 
-* email
-* password
+* email - string, required
+* password - string, required
 
 Response:
 
@@ -32,11 +32,14 @@ User object with api_token
 
 POST `/api/lessons`
 
+Headers:
+
+
+
 Parameters:
 
 * name - string, required
 * visibility - string, required, 'public' or 'private'
-
 
 
 
