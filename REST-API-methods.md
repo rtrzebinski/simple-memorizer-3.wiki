@@ -11,7 +11,7 @@ Response:
 
 User object with api_token
 
-***
+
 
 ### User login
 
