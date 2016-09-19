@@ -82,6 +82,16 @@ response: lessons collection
 
 ### Update lesson
 
+PATCH `/api/lessons/{lesson_id}`
+
+* api_token - string, required
+* name - string, optional
+* visibility - string, optional, 'public' or 'private'
+
+
+
+
+
 ### Delete lesson
 
 ### Create exercise
