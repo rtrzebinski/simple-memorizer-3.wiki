@@ -54,13 +54,18 @@ Response: lesson object
 
 ### Delete lesson
 
-### CreateExercise
-### FetchExercise
-### FetchExercisesOfLesson
-### UpdateExercise
-### DeleteExercise
-### FetchRandomExerciseOfLesson
-### IncreaseNumberOfGoodAnswersOfUser
-### IncreaseNumberOfBadAnswersOfUser
-### 
-### 
+### Create exercise
+
+### Fetch exercise
+
+### Fetch exercises of lesson
+
+### Update exercise
+
+### Delete exercise
+
+### Fetch random exercise of lesson
+
+### Increase number of good answers of user
+
+### Increase number of bad answers of user
