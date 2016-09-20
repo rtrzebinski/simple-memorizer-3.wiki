@@ -1,5 +1,23 @@
 [User signup](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-signup)
+
 [User login](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-login)
+
+[Create lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#create-lesson)
+
+[Fetch owned lessons](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-owned-lessons)
+
+[Subscribe lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#subscribe-lesson)
+
+[Unsubscribe lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#unsubscribe-lesson)
+
+[Fetch subscribed lessons](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-subscribed-lessons)
+
+[Fetch lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-lesson)
+
+[Update lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#update-lesson)
+
+
+
 
 ### User signup
 
