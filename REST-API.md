@@ -16,8 +16,23 @@
 
 [Update lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#update-lesson)
 
+[Delete lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#delete-lesson)
 
+[Create exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#create-exercise)
 
+[Fetch exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-exercise)
+
+[Fetch exercises of lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-exercises-of-lesson)
+
+[Update exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#update-exercise)
+
+[Delete exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#delete-exercise)
+
+[Fetch random exercise of lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-random-exercise-of-lesson)
+
+[Increase number of good answers of user](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#increase-number-of-good-answers-of-user)
+
+[Increase number of bad answers of user](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#increase-number-of-bad-answers-of-user)
 
 ### User signup
 
