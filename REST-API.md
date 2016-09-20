@@ -1,5 +1,4 @@
 [User signup](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-signup)
-
 [User login](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-login)
 
 ### User signup
