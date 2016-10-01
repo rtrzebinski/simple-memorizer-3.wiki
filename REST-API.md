@@ -1,4 +1,4 @@
-[User signup](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-signup)
+[User register](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-register)
 
 [User login](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-login)
 
@@ -34,9 +34,9 @@
 
 [Increase number of bad answers of user](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#increase-number-of-bad-answers-of-user)
 
-### User signup
+### User register
 
-POST `/api/signup` 
+POST `/api/register` 
 
 * email - string, required
 * password - string, required
