@@ -2,6 +2,8 @@
 
 [User login](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-login)
 
+[Send password reset email](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#send-password-reset-email)
+
 [Create lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#create-lesson)
 
 [Fetch owned lessons](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-owned-lessons)
