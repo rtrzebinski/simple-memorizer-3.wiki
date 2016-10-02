@@ -56,6 +56,14 @@ response: user object with api_token
 
 
 
+### Send password reset email
+
+POST `/api/password/email` 
+
+* email - string, required
+
+
+
 ### Create lesson
 
 POST `/api/lessons`
