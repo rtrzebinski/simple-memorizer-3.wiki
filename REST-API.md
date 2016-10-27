@@ -32,9 +32,9 @@
 
 [Fetch random exercise of lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-random-exercise-of-lesson)
 
-[Increase number of good answers of user](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#increase-number-of-good-answers-of-user)
+[Handle good answer](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#handle-good-answer)
 
-[Increase number of bad answers of user](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#increase-number-of-bad-answers-of-user)
+[Handle bad answer](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#handle-bad-answer)
 
 ### User register
 
