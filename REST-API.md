@@ -208,16 +208,16 @@ response: exercise object
 
 
 
-### Increase number of good answers of user
+### Handle good answer
 
-POST `/api/exercises/{exercise_id}/increase-number-of-good-answers-of-user`
+POST `/api/exercises/{exercise_id}/handle-good-user`
 
 * api_token - string, required
 
 
 
-### Increase number of bad answers of user
+### Handle bad answer
 
-POST `/api/exercises/{exercise_id}/increase-number-of-bad-answers-of-user`
+POST `/api/exercises/{exercise_id}/handle-bad-answer`
 
 * api_token - string, required
