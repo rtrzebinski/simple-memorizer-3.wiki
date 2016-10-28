@@ -210,7 +210,7 @@ response: exercise object
 
 ### Handle good answer
 
-POST `/api/exercises/{exercise_id}/handle-good-user`
+POST `/api/exercises/{exercise_id}/handle-good-answer`
 
 * api_token - string, required
 
