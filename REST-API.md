@@ -4,7 +4,7 @@
 
 [Send password reset email](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#send-password-reset-email)
 
-[Create lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#create-lesson)
+[Store lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#store-lesson)
 
 [Fetch owned lessons](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-owned-lessons)
 
@@ -20,7 +20,7 @@
 
 [Delete lesson](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#delete-lesson)
 
-[Create exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#create-exercise)
+[Store exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#store-exercise)
 
 [Fetch exercise](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#fetch-exercise)
 
@@ -66,7 +66,7 @@ POST `/api/password/email`
 
 
 
-### Create lesson
+### Store lesson
 
 POST `/api/lessons`
 
@@ -145,7 +145,7 @@ DELETE `/lessons/{lesson_id}`
 
 
 
-### Create exercise
+### Store exercise
 
 POST `/api/lessons/{lesson_id}/exercises`
 
