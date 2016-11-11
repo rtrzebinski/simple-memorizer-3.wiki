@@ -49,7 +49,7 @@ POST `/api/register`
 
 response codes:
 
-200 user object with api_token
+200 OK - user object with api_token
 
 422 invalid input
 
@@ -64,7 +64,7 @@ POST `/api/login`
 
 response codes:
 
-200 user object with api_token
+200 OK - user object with api_token
 
 401 incorrect credentials
 
@@ -82,6 +82,10 @@ response codes:
 
 200 OK
 
+422 invalid input
+
+450 email address does not belong to any user
+
 
 
 ### Store lesson
@@ -94,7 +98,7 @@ POST `/api/lessons`
 
 response codes:
 
-200 lesson object
+200 OK - lesson object
 
 401 unauthorized
 
@@ -110,7 +114,7 @@ GET `/api/lessons/owned`
 
 response codes:
 
-200 lessons collection
+200 OK - lessons collection
 
 401 unauthorized
 
@@ -129,6 +133,10 @@ response codes:
 
 401 unauthorized
 
+403 forbidden
+
+404 lesson not found
+
 
 
 ### Unsubscribe lesson
@@ -143,6 +151,10 @@ response codes:
 
 401 unauthorized
 
+403 forbidden
+
+404 lesson not found
+
 
 
 ### Fetch subscribed lessons
@@ -153,7 +165,7 @@ GET `/api/lessons/subscribed`
 
 response codes:
 
-200 lessons collection
+200 OK - lessons collection
 
 401 unauthorized
 
@@ -167,7 +179,7 @@ POST `/api/lessons/{lesson_id}`
 
 response codes:
 
-200 lesson object
+200 OK - lesson object
 
 401 unauthorized
 
@@ -187,7 +199,7 @@ PATCH `/api/lessons/{lesson_id}`
 
 response codes:
 
-200 lesson object
+200 OK - lesson object
 
 401 unauthorized
 
@@ -227,7 +239,7 @@ POST `/api/lessons/{lesson_id}/exercises`
 
 response codes:
 
-200 exercise object
+200 OK - exercise object
 
 401 unauthorized
 
@@ -247,7 +259,7 @@ GET `/api/exercises/{exercise_id}`
 
 response codes:
 
-200 exercise object
+200 OK - exercise object
 
 401 unauthorized
 
@@ -265,7 +277,7 @@ GET `/api/lessons/{lesson_id}/exercises`
 
 response codes:
 
-200 exercises collection
+200 OK - exercises collection
 
 401 unauthorized
 
@@ -285,7 +297,7 @@ PATCH `/api/exercises/{exercise_id}`
 
 response codes:
 
-200 exercise object
+200 OK - exercise object
 
 401 unauthorized
 
@@ -323,7 +335,7 @@ GET `/api/lessons/{lesson_id}/exercises/random`
 
 response codes:
 
-200 exercise object
+200 OK - exercise object
 
 401 unauthorized
 
