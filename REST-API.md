@@ -206,6 +206,8 @@ GET `/api/lessons/{lesson_id}/exercises/random`
 
 response: exercise object
 
+response code 450: not enough exercises in lesson to fetch random exercise
+
 
 
 ### Handle good answer
