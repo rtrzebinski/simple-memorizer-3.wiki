@@ -1,3 +1,5 @@
+Whenever object or collection is returned, it will be JSON encoded.
+
 [User register](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-register)
 
 [User login](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#user-login)
@@ -36,6 +38,8 @@
 
 [Handle bad answer](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#handle-bad-answer)
 
+
+
 ### User register
 
 POST `/api/register` 
@@ -43,7 +47,11 @@ POST `/api/register`
 * email - string, required
 * password - string, required
 
-response: user object with api_token
+response codes:
+
+200 user object with api_token
+
+422 invalid input
 
 
 
@@ -54,7 +62,13 @@ POST `/api/login`
 * email - string, required
 * password - string, required
 
-response: user object with api_token
+response codes:
+
+200 user object with api_token
+
+401 incorrect credentials
+
+422 invalid input
 
 
 
@@ -63,6 +77,10 @@ response: user object with api_token
 POST `/api/password/email` 
 
 * email - string, required
+
+response codes:
+
+200 OK
 
 
 
@@ -74,7 +92,13 @@ POST `/api/lessons`
 * name - string, required
 * visibility - string, required, 'public' or 'private'
 
-response: lesson object
+response codes:
+
+200 lesson object
+
+401 unauthorized
+
+422 invalid input
 
 
 
@@ -84,7 +108,11 @@ GET `/api/lessons/owned`
 
 * api_token - string, required
 
-response: lessons collection
+response codes:
+
+200 lessons collection
+
+401 unauthorized
 
 
 
@@ -95,6 +123,12 @@ POST `/api/lessons/{lesson_id}/user`
 
 * api_token - string, required
 
+response codes:
+
+200 OK
+
+401 unauthorized
+
 
 
 ### Unsubscribe lesson
@@ -102,6 +136,12 @@ POST `/api/lessons/{lesson_id}/user`
 DELETE `/api/lessons/{lesson_id}/user`
 
 * api_token - string, required
+
+response codes:
+
+200 OK
+
+401 unauthorized
 
 
 
@@ -111,7 +151,11 @@ GET `/api/lessons/subscribed`
 
 * api_token - string, required
 
-response: lessons collection
+response codes:
+
+200 lessons collection
+
+401 unauthorized
 
 
 
@@ -121,7 +165,15 @@ POST `/api/lessons/{lesson_id}`
 
 * api_token - string, required
 
-response: lesson object
+response codes:
+
+200 lesson object
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
 
 
 
@@ -133,7 +185,17 @@ PATCH `/api/lessons/{lesson_id}`
 * name - string, optional
 * visibility - string, optional, 'public' or 'private'
 
-response: lesson object
+response codes:
+
+200 lesson object
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
+
+422 invalid input
 
 
 
@@ -142,6 +204,16 @@ response: lesson object
 DELETE `/lessons/{lesson_id}`
 
 * api_token - string, required
+
+response codes: 
+
+200 OK
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
 
 
 
@@ -153,7 +225,17 @@ POST `/api/lessons/{lesson_id}/exercises`
 * question - string, required
 * answer - string, required
 
-response: exercise object
+response codes:
+
+200 exercise object
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
+
+422 invalid input
 
 
 
@@ -163,8 +245,15 @@ GET `/api/exercises/{exercise_id}`
 
 * api_token - string, required
 
-response: exercise object
+response codes:
 
+200 exercise object
+
+401 unauthorized
+
+403 forbidden
+
+404 exercise not found
 
 
 
@@ -174,7 +263,15 @@ GET `/api/lessons/{lesson_id}/exercises`
 
 * api_token - string, required
 
-response: exercises collection
+response codes:
+
+200 exercises collection
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
 
 
 
@@ -186,7 +283,17 @@ PATCH `/api/exercises/{exercise_id}`
 * question - string, optional
 * answer - string, optional
 
-response: exercise object
+response codes:
+
+200 exercise object
+
+401 unauthorized
+
+403 forbidden
+
+404 exercise not found
+
+422 invalid input
 
 
 
@@ -196,6 +303,16 @@ DELETE `/api/exercises/{exercise_id}`
 
 * api_token - string, required
 
+response codes:
+
+200 OK
+
+401 unauthorized
+
+403 forbidden
+
+404 exercise not found
+
 
 
 ### Fetch random exercise of lesson
@@ -204,9 +321,17 @@ GET `/api/lessons/{lesson_id}/exercises/random`
 
 * api_token - string, required
 
-response: exercise object
+response codes:
 
-response code 450: not enough exercises in lesson to fetch random exercise
+200 exercise object
+
+401 unauthorized
+
+403 forbidden
+
+404 lesson not found
+
+450 not enough exercises in lesson to fetch random exercise
 
 
 
@@ -216,6 +341,16 @@ POST `/api/exercises/{exercise_id}/handle-good-answer`
 
 * api_token - string, required
 
+response codes:
+
+200 OK
+
+401 unauthorized
+
+403 forbidden
+
+404 exercise not found
+
 
 
 ### Handle bad answer
@@ -223,3 +358,13 @@ POST `/api/exercises/{exercise_id}/handle-good-answer`
 POST `/api/exercises/{exercise_id}/handle-bad-answer`
 
 * api_token - string, required
+
+response codes:
+
+200 OK
+
+401 unauthorized
+
+403 forbidden
+
+404 exercise not found
