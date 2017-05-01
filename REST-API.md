@@ -51,6 +51,29 @@ response codes:
 
 200 OK - user object with api_token
 
+```
+{
+   "data":{
+      "id":524,
+      "email":"590787f962362@example.com",
+      "phone":null,
+      "referral_code":"",
+      "referral_balance":"0.00",
+      "credit_balance":0,
+      "last_billing_date":null,
+      "next_billing_date":"2017-05-01",
+      "first_week":true,
+      "paused_subscription":null,
+      "paused_subscription_date":null,
+      "billing_cycle":null,
+      "segments":[
+
+      ],
+      "api_token":"590787f962f84"
+   }
+}
+```
+
 422 invalid input
 
 
