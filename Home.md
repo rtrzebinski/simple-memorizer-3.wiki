@@ -24,5 +24,13 @@ Application consists of web interface, and REST API which allows intergation wit
 
 - App is covered by automated tests written with [PHPUnit](https://phpunit.de) framework. Test are set up to run using in memory [SQLite](sqlite) database, which significantly speeds up testing process.
 
-### How to run it with Docker
+## Setup
 
+To bootstrap the service, simply run `make up` in your terminal.
+
+## Prerequisites
+
+- [docker](https://www.docker.com/)
+- [docker-compose](https://docs.docker.com/compose/)
+- [make](https://www.gnu.org/software/make/)
+- `sh`
