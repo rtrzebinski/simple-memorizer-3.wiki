@@ -35,12 +35,14 @@ To bootstrap the service, simply run `make up` in your terminal.
 - [make](https://www.gnu.org/software/make/)
 - `sh`
 
-### Other commands
+### Useful commands
 
-`composer-install` Install composer dependencie.
+`make up` build and run the application
 
-`composer-update` Update composer dependencies.
+`composer-install` install composer dependencies
 
-`make ssh` Ssh to workspace container.
+`composer-update` update composer dependencies
 
-`make phpunit` Run phpunit tests in workspace container.
+`make ssh` ssh to workspace container
+
+`make phpunit` run phpunit test suite
