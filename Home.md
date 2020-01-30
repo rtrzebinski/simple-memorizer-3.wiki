@@ -2,6 +2,8 @@ Simple memorizer is a lightweight web application that helps to efficiently memo
 
 Application consists of web interface, and REST API which allows intergation with external client apps.
 
+[Wiki](https://github.com/rtrzebinski/simple-memorizer-3/wiki)
+
 [REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
 
 [Application live demo](https://simple-memorizer.online)
