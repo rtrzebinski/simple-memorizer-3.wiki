@@ -16,7 +16,7 @@ Application consists of web interface, and REST API which allows intergation wit
 
 - Questions that user knows less are served more often, questions that user knows better are server less othwen. This way user can efficiently memorize the entire lesson.
 
-### Technical details
+### Implementation details
 
 - Application is developed using [Laravel 5](https://laravel.com) and [PHP 7](http://php.net).
 
@@ -28,7 +28,7 @@ Application consists of web interface, and REST API which allows intergation wit
 
 To bootstrap the service, simply run `make up` in your terminal.
 
-## Prerequisites
+### Prerequisites
 
 - [docker](https://www.docker.com/)
 - [docker-compose](https://docs.docker.com/compose/)
