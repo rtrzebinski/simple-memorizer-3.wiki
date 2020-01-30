@@ -34,3 +34,13 @@ To bootstrap the service, simply run `make up` in your terminal.
 - [docker-compose](https://docs.docker.com/compose/)
 - [make](https://www.gnu.org/software/make/)
 - `sh`
+
+### Other commands
+
+`composer-install` Install composer dependencie.
+
+`composer-update` Update composer dependencies.
+
+`make ssh` Ssh to workspace container.
+
+`make phpunit` Run phpunit tests in workspace container.
