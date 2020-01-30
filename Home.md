@@ -1,4 +1,4 @@
-Simple memorizer is a lightweight web application that helps to efficiently memorize any question-answer sets. This is third rewrite of the app, it was internally redesigned and implemented with [Laravel framework](https://laravel.com) and [PHP 7](http://php.net).
+Simple memorizer is a lightweight web application that helps to efficiently memorize any question-answer sets.
 
 Application consists of web interface, and REST API which allows intergation with external client apps.
 
