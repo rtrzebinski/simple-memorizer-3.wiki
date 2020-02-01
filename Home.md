@@ -4,12 +4,6 @@ Simple memorizer helps to efficiently memorize any question-answer sets.
 
 [Application live demo](https://simple-memorizer.online)
 
-### REST API
-
-Application provides WEB interface as well as REST API, which allows intergation with external client apps.
-
-[REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
-
 ### How does it work
 
 - User can subscribe and learn one of lessons created by other users, or create own lesson. Lessons created by user might be public (these might be used by other users) or private (these are visible for lesson creator only).
@@ -29,6 +23,12 @@ Application provides WEB interface as well as REST API, which allows intergation
 - [MySQL](https://mysql.com) database serves as data store
 
 - App is covered by automated tests written with [PHPUnit](https://phpunit.de) framework. Tests are set up to run using in memory [SQLite](sqlite) database, which significantly speeds up testing process.
+
+### REST API
+
+Application provides WEB interface as well as REST API, which allows intergation with external client apps.
+
+[REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
 
 ## Docker support
 
