@@ -6,15 +6,17 @@ Simple memorizer helps to efficiently memorize any question-answer sets.
 
 ### How does it work
 
-- User can subscribe and learn one of lessons created by other users, or create own lesson.
+- User can subscribe and learn one of lessons created by other users or create own lesson.
 
 - Lessons created by user might be public (these might be used by other users) or private (these are visible for lesson creator only).
 
 - Each lesson contains number of exercises. Exercises has question and answer.
 
-- In learning mode application asks user if he knows the answer to question. User gives app feedback - if he knows the answer, or not. App stores this information and uses it to adjust order of questions being asked.
+- When learning user is asked if he knows the answer to question. User gives app feedback - if he knows the answer or not. App stores this information and uses it to adjust order of questions being asked.
 
 - App engine is analysing previous answers of a user, and serves next questions is optimal order, to ensure most efficient learning process.
+
+- Generally questions that user knows less are served more often, questions that user knows better are server less othwen. More other rules also applies.
 
 ### Implementation details
 
