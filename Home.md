@@ -2,11 +2,11 @@
 
 Simple memorizer is application that helps to efficiently memorize any question-answer sets.
 
-Application provides WEB interface as well as REST API, which allows intergation with external client apps.
-
-### Links
-
 [Application live demo](https://simple-memorizer.online)
+
+### REST API
+
+Application provides WEB interface as well as REST API, which allows intergation with external client apps.
 
 [REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
 
