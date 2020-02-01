@@ -12,7 +12,7 @@ Simple memorizer helps efficiently memorizing any question-answer sets.
 
 - Each lesson contains number of exercises. Exercises has question and answer.
 
-- When learning user is asked if he knows the answer to question. User gives app feedback - if he knows the answer or not. App stores this information and uses it to adjust order of questions being asked.
+- While learning, user is asked if he knows the answer to a question. User might gives app the feedback simply pressing one of 2 buttons - if he knows the answer or not. App stores this information and uses it to adjust order of questions being asked.
 
 - Generally questions that user knows less are served more often and questions that user knows better are served less often.
 
