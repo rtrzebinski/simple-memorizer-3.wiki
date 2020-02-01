@@ -1,3 +1,5 @@
+## About
+
 Simple memorizer is a lightweight web application that helps to efficiently memorize any question-answer sets.
 
 Application consists of web interface, and REST API which allows intergation with external client apps.
