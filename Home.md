@@ -47,7 +47,7 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 `make test` run phpunit test suite
 
-`make ssh` ssh to workspace container
+`make ssh` ssh to workspace container (to run artisan or composer commands for instance)
 
 `composer-install` install composer dependencies
 
