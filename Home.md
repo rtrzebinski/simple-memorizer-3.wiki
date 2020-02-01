@@ -1,6 +1,6 @@
 ## About
 
-Simple memorizer helps to efficiently memorize any question-answer sets.
+Simple memorizer helps efficiently memorizing any question-answer sets.
 
 [Application live demo](https://simple-memorizer.online)
 
@@ -30,7 +30,7 @@ Simple memorizer helps to efficiently memorize any question-answer sets.
 
 ### REST API
 
-Application provides WEB interface as well as REST API, which allows intergation with external client apps.
+Application provides WEB interface as well as REST API, which allows integration with external client apps.
 
 [REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
 
@@ -49,7 +49,7 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 `make up` build and run the application
 
-`make db` access cli mysql cient
+`make db` access cli mysql client
 
 `make test` run phpunit test suite
 
