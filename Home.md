@@ -14,7 +14,7 @@ Simple memorizer helps to efficiently memorize any question-answer sets.
 
 - In learning mode application asks user if he knows the answer to question. User gives app feedback - if he knows the answer, or not. App stores this information and uses it to adjust order of questions being asked.
 
-- Algorithm is analysing previous answers of users and serves next questions is optimal order to ensure most efficient learning process.
+- App engine is analysing previous answers of a user, and serves next questions is optimal order, to ensure most efficient learning process.
 
 ### Implementation details
 
