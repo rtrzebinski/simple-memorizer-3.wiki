@@ -30,7 +30,7 @@ Application consists of web interface, and REST API which allows intergation wit
 
 ## Docker support
 
-Thanks to [Laradock](https://laradock.io) project has built in [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can run and develop application locally using few simple commands listed below.
+Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can run and develop application locally using few simple commands listed below.
 
 ### Prerequisites
 
