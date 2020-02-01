@@ -8,7 +8,7 @@ Simple memorizer helps efficiently memorizing any question-answer sets.
 
 - User can subscribe and learn one of lessons created by other users or create own lesson.
 
-- Lessons created by user might be public (these might be used by other users) or private (these are visible for lesson creator only).
+- Lessons created by user might be public (can be used by other users) or private (visible for lesson creator only).
 
 - Each lesson contains number of exercises. Exercises has question and answer.
 
