@@ -55,10 +55,10 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 - `make start` - start Docker services, prepare and run application
 - `make composer-install` - install composer dependencies
 - `make composer-update` - update composer dependencies
-- `make artisan-key-generate` - 
-- `make artisan-migrate` - 
-- `make artisan-seed` - 
-- `make artisan-telescope-clear` - 
-- `make mysql` - 
-- `make ssh` - 
-- `make test` - 
+- `make artisan-key-generate` - set the application key
+- `make artisan-migrate` - run all migrations
+- `make artisan-seed` - seed the database with records
+- `make artisan-telescope-clear` - clear all entries from Telescope
+- `make mysql` - connect to dev database via mysql cli client
+- `make ssh` - ssh to workspace container
+- `make test` - run phpunit test suite
