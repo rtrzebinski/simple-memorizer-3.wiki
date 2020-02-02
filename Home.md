@@ -47,12 +47,12 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 ### Commands
 
-- `make build` - 
-- `make up` - 
-- `make down` - 
-- `make restart` - 
-- `make run` - 
-- `make start` - 
+- `make build` - build or rebuild Docker services
+- `make up` - start Docker services
+- `make down` - stop Docker services
+- `make restart` - restart Docker services
+- `make run` - install composer dependencies, migrate and seed database, run application
+- `make start` - start Docker services and run the application
 - `make composer-install` - 
 - `make composer-update` - 
 - `make artisan-key-generate` - 
