@@ -47,6 +47,23 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 ### Commands
 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+`make ` - 
+
+
+
+
 `make up` build and run the application
 
 `make db` access cli mysql client
