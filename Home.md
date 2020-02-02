@@ -47,18 +47,18 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 ### Commands
 
-`make build` - 
-`make up` - 
-`make down` - 
-`make restart` - 
-`make run` - 
-`make start` - 
-`make composer-install` - 
-`make composer-update` - 
-`make artisan-key-generate` - 
-`make artisan-migrate` - 
-`make artisan-seed` - 
-`make artisan-telescope-clear` - 
-`make mysql` - 
-`make ssh` - 
-`make test` - 
+- `make build` - 
+- `make up` - 
+- `make down` - 
+- `make restart` - 
+- `make run` - 
+- `make start` - 
+- `make composer-install` - 
+- `make composer-update` - 
+- `make artisan-key-generate` - 
+- `make artisan-migrate` - 
+- `make artisan-seed` - 
+- `make artisan-telescope-clear` - 
+- `make mysql` - 
+- `make ssh` - 
+- `make test` - 
