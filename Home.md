@@ -51,7 +51,7 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 - `make up` - start Docker services
 - `make down` - stop Docker services
 - `make restart` - restart Docker services
-- `make run` - prepare (install composer dependencies, migrate and seed database etc.) and run application
+- `make run` - prepare and run application
 - `make start` - start Docker services, prepare and run application
 - `make composer-install` - install composer dependencies
 - `make composer-update` - update composer dependencies
