@@ -55,7 +55,6 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 - `make start` - start docker services, prepare and run application
 - `make composer-install` - install composer dependencies
 - `make composer-update` - update composer dependencies
-- `make artisan-key-generate` - set the application key
 - `make artisan-migrate` - run all migrations
 - `make artisan-seed` - seed the database with records
 - `make artisan-telescope-clear` - clear all entries from telescope
