@@ -47,31 +47,18 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 ### Commands
 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-`make ` - 
-
-
-
-
-`make up` build and run the application
-
-`make db` access cli mysql client
-
-`make test` run phpunit test suite
-
-`make ssh` ssh to workspace container (to run artisan or composer commands for instance)
-
-`composer-install` install composer dependencies
-
-`composer-update` update composer dependencies
+`make build` - 
+`make up` - 
+`make down` - 
+`make restart` - 
+`make run` - 
+`make start` - 
+`make composer-install` - 
+`make composer-update` - 
+`make artisan-key-generate` - 
+`make artisan-migrate` - 
+`make artisan-seed` - 
+`make artisan-telescope-clear` - 
+`make mysql` - 
+`make ssh` - 
+`make test` - 
