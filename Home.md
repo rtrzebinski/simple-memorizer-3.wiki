@@ -4,6 +4,8 @@ Simple memorizer helps efficiently memorizing any question-answer sets.
 
 [Application live demo](https://simple-memorizer.online)
 
+[![Build Status](https://travis-ci.com/rtrzebinski/simple-memorizer-3.svg?branch=master)](https://travis-ci.com/rtrzebinski/simple-memorizer-3)
+
 ### How does it work
 
 - User can subscribe and learn one of lessons created by other users or create own lesson.
@@ -47,17 +49,25 @@ Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https:
 
 ### Commands
 
-- `make build` - build or rebuild docker services
-- `make up` - start docker services
-- `make down` - stop docker services
-- `make restart` - restart docker services
-- `make run` - prepare and run application
-- `make start` - start docker services, prepare and run application
-- `make composer-install` - install composer dependencies
-- `make composer-update` - update composer dependencies
-- `make artisan-migrate` - run all migrations
-- `make artisan-seed` - seed the database with records
-- `make artisan-telescope-clear` - clear all entries from telescope
-- `make mysql` - connect to dev database via mysql cli client
-- `make ssh` - ssh to workspace container
-- `make test` - run phpunit test suite
+To start local environment simply run `$ make start`.
+
+```
+simple-memorizer-3 $ make
+target                         help
+------                         ----
+help                           Show this help
+clean                          Stop all running docker containers (recommended to run before 'start' command to ensure ports are not taken)
+start                          Create and start containers, composer dependencies, db migrate and seed etc. - everything in one command
+build                          Build or re-build containers
+up                             Start containers
+down                           Stop and remove containers, networks, images, and volumes
+composer-install               Composer install
+composer-update                Composer update
+db-create                      Create dev mysql database
+db-migrate                     Migrate dev mysql database
+db-seed                        Seed dev mysql database
+bash                           SSH workspace container (run bash)
+test                           Run all unit tests or given test file
+test-filter                    Run unit tests of given class or test method
+paratest                       Run test with paratest
+```
