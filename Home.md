@@ -26,7 +26,7 @@ Simple memorizer helps efficiently memorizing any question-answer sets.
 
 - [MySQL](https://mysql.com) database serves as data store
 
-- App is covered by automated tests written with [PHPUnit](https://phpunit.de) framework. Tests are set up to run using in memory [SQLite](sqlite) database, which significantly speeds up testing process.
+- App is covered by automated tests written with [PHPUnit](https://phpunit.de) framework. Tests are set up to run using in memory [SQLite](https://www.sqlite.org/) database, which significantly speeds up testing process.
 
 ### REST API
 
