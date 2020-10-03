@@ -36,9 +36,9 @@ Application provides WEB interface as well as REST API, which allows integration
 
 API only provides basic features at the moment, as development is currently focused on the WEB interface.
 
-## Docker support
+## Local environment
 
-Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can **easily run and develop application locally** using few simple commands listed below.
+Thanks to [Laradock](https://laradock.io) project has a built in local environment with [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can **easily run and develop application locally** using few simple commands listed below.
 
 ### Prerequisites
 
