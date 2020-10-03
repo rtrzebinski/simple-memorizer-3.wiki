@@ -34,6 +34,8 @@ Application provides WEB interface as well as REST API, which allows integration
 
 [REST API documentation](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
 
+API only provides basic features at the moment, as development is currently focused on the WEB interface.
+
 ## Docker support
 
 Thanks to [Laradock](https://laradock.io) project has a built in [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can **easily run and develop application locally** using few simple commands listed below.
