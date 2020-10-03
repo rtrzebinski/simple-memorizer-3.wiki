@@ -1,4 +1,4 @@
-### How does it work
+## How does it work
 
 - User can subscribe and learn one of lessons created by other users or create own lesson.
 
@@ -12,7 +12,7 @@
 
 - App engine is analysing previous answers of a user, and serves next questions is optimal order, to ensure most efficient learning process.
 
-### Implementation details
+## Implementation details
 
 - Application is developed with [PHP 7](http://php.net) and [Laravel framework](https://laravel.com).
 
@@ -22,7 +22,7 @@
 
 - App is covered by automated tests written with [PHPUnit](https://phpunit.de) framework. Tests are set up to run using in memory [SQLite](https://www.sqlite.org/) database, which significantly speeds up testing process.
 
-### REST API
+## REST API
 
 Application provides WEB interface as well as REST API, which allows integration with external client apps.
 
