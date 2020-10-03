@@ -1,9 +1,3 @@
-## About
-
-Simple memorizer helps efficiently memorizing any question-answer sets.
-
-[Application live demo](https://simple-memorizer.online)
-
 ### How does it work
 
 - User can subscribe and learn one of lessons created by other users or create own lesson.
