@@ -60,6 +60,7 @@ composer-update                Composer update
 db-create                      Create dev mysql database
 db-migrate                     Migrate dev mysql database
 db-seed                        Seed dev mysql database
+db-fresh                       Create, migrate and seed mysql database
 bash                           SSH workspace container (run bash)
 test                           Run all unit tests or given test file
 test-filter                    Run unit tests of given class or test method
