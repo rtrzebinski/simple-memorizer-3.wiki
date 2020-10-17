@@ -1,4 +1,2 @@
-TODO
-
 ### Lessons and exercises
 
