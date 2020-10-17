@@ -1,5 +1,3 @@
-# in progress..
-
 public and private lessons
 
 subscribing to existing lessons
