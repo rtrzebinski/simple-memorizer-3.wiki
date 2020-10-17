@@ -6,18 +6,9 @@ Application provides WEB interface as well as REST API, which allows integration
 
 API only provides basic features at the moment, as development is currently focused on the WEB interface.
 
-## Local environment
+## Docker support
 
-Thanks to [Laradock](https://laradock.io) project has a built in local environment with [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can **easily run and develop application locally** using few simple commands listed below.
-
-### Prerequisites
-
-- [docker](https://www.docker.com/)
-- [docker-compose](https://docs.docker.com/compose/)
-- [make](https://www.gnu.org/software/make/)
-- `sh`
-
-### Commands
+Thanks to [Laradock](https://laradock.io) project has a built in **local environment** with [Docker](https://www.docker.com) support. If you have [Docker](https://www.docker.com) installed you can **easily run and develop application locally** using few simple commands listed below.
 
 To start local environment simply run `$ make start`.
 
