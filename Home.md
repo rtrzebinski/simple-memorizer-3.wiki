@@ -1,5 +1,3 @@
-__TOC__
-
 ## REST API
 
 Application provides WEB interface as well as REST API, which allows integration with external client apps.
