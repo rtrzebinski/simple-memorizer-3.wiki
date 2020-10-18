@@ -26,3 +26,5 @@ no bidirectional
 
 learning favourite lessons
 no bidirectional
+
+keyboard shortcuts
