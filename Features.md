@@ -28,3 +28,5 @@ learning favourite lessons
 no bidirectional
 
 keyboard shortcuts
+
+quick learning - use space bar to show answer / skip to next question
