@@ -22,8 +22,8 @@ In learning mode user is presented with a single question and has a few availabl
 
 - display the answer
 - jump to next question
-- provide good answer (will register good answer and jump to next question)
 - provide bad answer (will register bad answer and jump to next question)
+- provide good answer (will register good answer and jump to next question)
 
 It is possible to learn a single lesson at a time, all owned + subscribed lessons together and favorite lessons.
 
@@ -31,4 +31,5 @@ It is possible to learn a single lesson at a time, all owned + subscribed lesson
 
 space bar - display the answer / next lesson
 up arrow - display the answer
-
+left arrow - provide bad answer
+right arrow - provide good answer
