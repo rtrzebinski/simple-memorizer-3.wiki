@@ -27,12 +27,8 @@ In learning mode user is presented with a single question and has a few availabl
 
 It is possible to learn a single lesson at a time, all owned + subscribed lessons together and favorite lessons.
 
+### Keyboard shortcuts in learning mode
 
+space bar - display the answer / next lesson
+up arrow - display the answer
 
-
-
-### Using keaboard
-
-keyboard shortcuts
-
-quick learning - use space bar to show answer / skip to next question
