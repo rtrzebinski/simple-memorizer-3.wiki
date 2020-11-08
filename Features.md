@@ -29,7 +29,7 @@ It is possible to learn a single lesson at a time, all owned + subscribed lesson
 
 ### Keyboard shortcuts in learning mode
 
-space bar - display the answer / next lesson
-up arrow - display the answer
-left arrow - provide bad answer
-right arrow - provide good answer
+- space bar - display the answer / next lesson
+- up arrow - display the answer
+- left arrow - provide bad answer
+- right arrow - provide good answer
