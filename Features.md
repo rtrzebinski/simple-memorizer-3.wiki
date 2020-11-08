@@ -8,9 +8,11 @@ Lessons can be aggregated into each other allowing multi layer grouping - for in
 
 When one lesson is merged into another all exercises are moved from source to destination lesson followed by discarding the source.
 
-Exercises of given lesson can be exported as a CSV file. This will also contain results of exporting user. CSV import is planed, but not implemented just yet.
+Exercises of given lesson can be exported as a CSV file. This will also contain results of exporting user. CSV import is planed but not implemented just yet.
 
 ## Exercises
+
+Lesson owner can add any number of exercises to it.
 
 managing exercises
 
