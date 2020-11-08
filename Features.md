@@ -2,13 +2,13 @@
 
 User can add a lesson as public or private. Public lessons are visible to other users who can subscribe to them. Subscribers can learn a lesson but can not modify exercises or settings. Private lessons are visible for lesson owner only.
 
-bidirectional lessons
+Lesson can be set as bidirectional (flag defaults to false). For bidirectional lessons questions are randomly swapped with answers on learning mode, which is useful for instance in foreign language vocabulary learning.
 
-aggregating lessons
+Lessons can be aggregated into each other allowing multi layer grouping - for instance set of lessons from given period (month, semestr) could be aggregated into one and learnt together. It it also possible to keep adding more lessons into the aggregate with learning progress.
 
-merging lessons
+When one lesson is merged into another all exercises are moved from source to destination lesson followed by discarding the source.
 
-lesson CSV export and import
+Exercises of given lesson can be exported as a CSV file. This will also contain results of exporting user. CSV import is planed, but not implemented just yet.
 
 ## Exercises
 
