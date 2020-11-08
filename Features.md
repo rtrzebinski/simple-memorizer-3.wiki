@@ -12,17 +12,24 @@ Exercises of given lesson can be exported as a **CSV** file. This will also cont
 
 ## Exercises
 
-Each exercise has a question and answer. Only lesson owner can modify exercises of a lesson. Any number of exercises can be created for a lesson.
+Each exercise has a question and answer. Only lesson owner can modify exercises of a lesson. Any number of exercises can be created for a lesson. Exercise can not be created without a lesson.
 
-There is a config value with number of exercises lesson must have, to allow user to start learning it. 
+There is a config value with number of exercises lesson must have, to allow user to start learning it. Below that value even public lessons are not visible for other users.
 
 ## Learning
 
-learning a lesson
+In learning mode user is presented with a single question and has a few available actions:
 
-learning all subscribed lessons
+- display the answer
+- jump to next question
+- provide good answer (will register good answer and jump to next question)
+- provide bad answer (will register bad answer and jump to next question)
 
-learning favourite lessons
+It is possible to learn a single lesson at a time, all owned + subscribed lessons together and favorite lessons.
+
+
+
+
 
 ### Using keaboard
 
