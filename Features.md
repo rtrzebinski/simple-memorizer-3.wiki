@@ -1,10 +1,6 @@
 ## Lessons
 
-public and private lessons
-
-subscribing to existing lessons
-
-adding new lesson
+User can add a lesson as public or private. Public lessons are visible to other users who can subscribe to them. Subscribers can learn a lesson but can not modify exercises or settings. Private lessons are visible for lesson owner only.
 
 bidirectional lessons
 
