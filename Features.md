@@ -12,24 +12,24 @@ Exercises of given lesson can be exported as a **CSV** file. This will also cont
 
 ## Exercises
 
-Each exercise has a question and answer. Any number of exercises can be created for a lesson. Exercise can not be created without a lesson. Only lesson owner can modify exercises.
+Each exercise has a **question** and **answer**. Any number of exercises can be created for a lesson. Exercise can not be created without a lesson. Only lesson owner can modify exercises.
 
-There is a config value with number of exercises lesson must have, to allow user to start learning it. Below that value even public lessons are not visible for other users.
+There is a config value with number of exercises lesson must have, to allow user to start learning it. Below that value even public lessons are not visible for other users, and no one can start learning mode on them.
 
 ## Learning
 
-In learning mode user is presented with a single question and has a few available actions:
+In **learning mode** user is presented with a single question and has a few available actions:
 
-- display the answer
-- jump to next question
-- provide bad answer (will register bad answer and jump to next question)
-- provide good answer (will register good answer and jump to next question)
+- display the **answer**
+- jump to **next question**
+- provide **bad answer** (will register bad answer and jump to next question)
+- provide **good answer** (will register good answer and jump to next question)
 
 It is possible to learn a single lesson at a time, all owned + subscribed lessons together and favorite lessons.
 
 ### Keyboard shortcuts in learning mode
 
-- space bar - display the answer / jump to next question
-- up arrow - display the answer
-- left arrow - provide bad answer
-- right arrow - provide good answer
+- space bar - display the **answer** / jump to **next question**
+- up arrow - display the **answer**
+- left arrow - provide **bad answer**
+- right arrow - provide **good answer**
