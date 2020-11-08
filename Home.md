@@ -7,5 +7,4 @@ Welcome to Simple Memorizer documentation!
 * [Learning algorithm](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Learning-algorithm)
 * [REST API](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API)
     * [Methods](https://github.com/rtrzebinski/simple-memorizer-3/wiki/REST-API#methods)
-* [Roadmap](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Roadmap)
 * [Technical details](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Technical-details)
