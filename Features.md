@@ -2,7 +2,7 @@
 
 User can add a lesson as public or private. Public lessons are visible to other users who can subscribe to them. Subscribers can learn a lesson but can not modify exercises or settings. Private lessons are visible for lesson owner only.
 
-Lesson can be set as bidirectional (flag defaults to false). For bidirectional lessons questions are randomly swapped with answers on learning mode, which is useful for instance in foreign language vocabulary learning.
+A lesson can be set as bidirectional (flag defaults to false). For bidirectional lessons questions are randomly swapped with answers on learning mode, which is useful for foreign language vocabulary learning.
 
 Lessons can be aggregated into each other allowing multi layer grouping - for instance set of lessons from given period (month, semestr) could be aggregated into one and learnt together. It it also possible to keep adding more lessons into the aggregate with learning progress.
 
