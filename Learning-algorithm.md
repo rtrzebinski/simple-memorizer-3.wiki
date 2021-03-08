@@ -54,10 +54,21 @@ Number of good answers = 3 -> `20 points`
 
 Number of good answers > 3 -> `1 points`
 
-^^ fixed numer of points for only good answers, decrease probability with increasing good answers
+_^^ fixed numer of points for only good answers, decrease probability with increasing good answers_
 
+- If none of above applied calculate number of points related to percent of good answer:
 
-points calculation
+```
+For percent of good answer = 0 return 100 points (maximum).
+For percent of good answer = 100 return 1 point (minimum).
+For percent of good answer = 20 return 80 points.
+For percent of good answer = 50 return 50 points.
+For percent of good answer = 90 return 10 points.
+etc.
+```
+
+***
+
 
 hiding exercise after good answer
 
