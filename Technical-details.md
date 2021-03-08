@@ -61,7 +61,7 @@ Some repository interfaces have two concrete classes - one for authenticated and
 
 This is because often the same interface can be used to fetch data for these two contexts.
 
-An example is a list of available lessons displayed on the home page. For authenticated user it will contain lessons that user does not yet subscribe - already subscribed would be filtered out. Although for guest user all lessons that matches criteria will be displayed, as guest user has no subscribed lessons.
+An example is a list of available lessons displayed on the home page. For authenticated user it will contain lessons that user does not yet subscribe - already subscribed would be filtered out. Although for guest user all lessons will be displayed as guest user has no subscribed lessons.
 
 Corresponding class and methods would be:
 
