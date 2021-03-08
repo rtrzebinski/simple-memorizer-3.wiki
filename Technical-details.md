@@ -98,3 +98,7 @@ Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when 
 - `exercise_results.number_of_bad_answers`, `number_of_good_answers.number_of_bad_answers_today`, `number_of_good_answers.latest_bad_answer`
 
 Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when bad answer for a question is detected.
+
+- `exercise_results.percent_of_good_answers`
+
+Computed and stored by `App\Listeners\UpdatePercentOfGoodAnswersOfExerciseResult` when either good or bad answer for a question is detected.
