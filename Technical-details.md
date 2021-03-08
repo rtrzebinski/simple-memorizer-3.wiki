@@ -87,7 +87,7 @@ Application is heavily using Laravel events and listeners. Connection between th
 
 ### Database caching
 
-Some numeric data that could be calculated on the fly is actually calculated in the background and cached in the database. The reason is to keep request latency as low as possible.
+Some numeric data that could be calculated on the fly is actually calculated in the background and cached in the database. The reason is to keep request latency as low as possible by simplifying SQL queries.
 
 Examples of such data are:
 
