@@ -1,13 +1,13 @@
 ### Efficiency
 
-Application is designed for high efficiency and minimal latency. As this is a hobby project I only wanted to use a single server with very limited resources to reduce the cost of it's maintenance, while still providing a decent performance.
+Application is designed for high efficiency and minimal latency. As this is a hobby project I only wanted to use a single server with very limited resources to reduce the cost of it's maintenance while still providing a decent performance.
 
 A lot of effort was taken into optimisation including:
 
 - minimising number of database queries
 - processing whatever possible in the background
 - learning algorithm with fast questions serving
-- efficient caching
+- efficient results caching
 
 ### Testing
 
