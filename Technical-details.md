@@ -38,7 +38,7 @@ OK (520 tests, 2342 assertions)
 
 In `App\Structures` namespace there are structures and repositories. 
 
-Structures represent denormalised data fetched from the database - typically a result of query joining multiple tables. Unlike arrays these have typed fields, which makes them easier to use and more IDE friendly.
+Structures represent denormalised data fetched from the database - typically a result of query joining multiple tables. Unlike PHP arrays these have typed properties making them safer to use and more IDE friendly.
 
 Repositories are executing SQL queries and returning results as structures or collections of structures.
 
