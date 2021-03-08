@@ -53,5 +53,3 @@ Application is heavily using Laravel events and listeners. Connection between th
 - smaller classes, easier to follow simple responsibility principle
 - less coupling between classes
 - operations not needing synchronous processing are run in the background using message queue making request processing faster
-
-### Learning service
