@@ -14,6 +14,8 @@ In order to run tests in parallel `paratestphp/paratest` is used. Command to run
 ./vendor/bin/paratest --runner SqliteRunner
 ```
 
+### Structures and repositories
+
 
 
 structures
