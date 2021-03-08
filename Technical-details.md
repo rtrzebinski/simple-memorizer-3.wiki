@@ -86,3 +86,15 @@ Application is heavily using Laravel events and listeners. Connection between th
 - operations not needing synchronous processing are run in the background using message queue making request processing faster
 
 ### Database caching
+
+Some numeric data that could be calculated on the fly is actually calculated in the background and cached in the database. The reason is to keep request latency as low as possible.
+
+Examples of such data are:
+
+- `exercise_results.number_of_good_answers`, `number_of_good_answers.number_of_good_answers_today`, `number_of_good_answers.latest_good_answer`
+
+Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when good answer for a question is detected.
+
+- `exercise_results.number_of_bad_answers`, `number_of_good_answers.number_of_bad_answers_today`, `number_of_good_answers.latest_bad_answer`
+
+Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when bad answer for a question is detected.
