@@ -16,12 +16,13 @@ Points calculator is assigning each exercise a points value between 0 and 100. T
 
 The following conditions are checked in order:
 
-Exercise is new (never answered) -> 100 points
+- Exercise is new (never answered) -> 100 points
 
 ^^ prioritises new exercises
 
-Both good and bad answers today + good was latest -> 0 points
-Just good answer today -> 0 points
+- Both good and bad answers today + good was latest -> 0 points
+
+- Just good answer today -> 0 points
 
 ^^ prevents already well known exercise from being served same day again
 
