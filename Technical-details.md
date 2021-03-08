@@ -8,7 +8,9 @@ Automated tests are divided into 3 groups / namespaces:
 
 SQLite database with `:memory:` connection type is used when a test needs to use DB. This significantly improved testing performance by eliminating I/O latency.
 
-In order to run tests in parallel `paratestphp/paratest` is used. Command to run tests in multiple threads is:
+In order to run tests in parallel `paratestphp/paratest` is used.
+
+It takes around 1.5 seconds to run 520 tests in memory on a 8 core machine using 16 parallel processes.
 
 ```
 simple-memorizer-3 $ ./vendor/bin/paratest --runner SqliteRunner
@@ -31,8 +33,6 @@ Time: 00:01.554, Memory: 10.00 MB
 
 OK (520 tests, 2342 assertions)
 ```
-
-It takes around 1.5 seconds to run 520 tests in memory on a 8 core machine using 16 parallel processes.
 
 ### Structures and repositories
 
