@@ -39,7 +39,7 @@ GuestUserLessonRepository::fetchAvailableUserLessons(): Collection
 AuthenticatedUserLessonRepository::fetchAvailableUserLessons(): Collection
 ```
 
-Controller does not know which concrete version is used as it only has repository injected. Actual binding is done in `App\Providers\StructuresServiceProvider` - it assigns specific repositories to interfaces based on whether user is authenticated or not.
+Controller does not know which concrete version is used as it only has an interface injected. Actual binding is done in `App\Providers\StructuresServiceProvider` - it assigns specific repositories to interfaces based on whether user is authenticated or not.
 
 
 
