@@ -77,4 +77,8 @@ etc.
 
 hiding exercise after good answer
 
+### Available config values
+
+
+
 number of bad answers allowed per day
