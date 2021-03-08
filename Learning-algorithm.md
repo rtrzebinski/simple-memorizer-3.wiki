@@ -10,7 +10,7 @@ When an answer to a given question is registered the following happens:
 
 These results are stored in `exercise_results` pivot table that is connecting user with exercise.
 
-Based on the above `App\Services\PointsCalculator` is calculating points per each exercise in lesson that is being learnt.
+Based on the above `App\Services\PointsCalculator` is calculating points per every exercise in lesson that is being learnt.
 
 Points calculator is assigning each exercise a points value between 0 and 100. The more points the bigger chance for an exercise to be served next. 0 points meaning not possible to serve an exercise. 100 points exercise having 100 times bigger possibility to be served than 1 point exercise.
 
