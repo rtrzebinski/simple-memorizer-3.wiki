@@ -2,7 +2,7 @@
 
 Automated tests are divided into 3 groups / namespaces:
 
-- Functional -> tests of entire feature flows
+- Functional -> tests of entire feature flows / user stories
 - Integration -> tests involving multiple classes
 - Unit -> tests of given unit (class)
 
