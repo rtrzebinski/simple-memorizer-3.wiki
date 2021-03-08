@@ -26,7 +26,24 @@ This approach is faster than using models because typically a single query can p
 
 ### Authenticated and guest user repositories
 
-events and listeners
+Some repository interfaces have two concrete classes - one for authenticated and one for guest user.
+
+This is because often the same interface can be used to fetch data for these two contexts.
+
+An example is a list of available lessons displayed on home page. For authenticated user it will contain lessons that user does not yet subscribe - already subscribed would be filtered out. Although for guest user all lessons that matches criteria will be displayed, as guest user has no subscribed lessons.
+
+Corresponding class and methods would be:
+
+```
+GuestUserLessonRepository::fetchAvailableUserLessons(): Collection
+AuthenticatedUserLessonRepository::fetchAvailableUserLessons(): Collection
+```
+
+Controller does not know which concrete version is used as it only has repository injected. Actual binding is done in `App\Providers\StructuresServiceProvider` - it assigns specific repositories to interfaces based on whether user is authenticated or not.
+
+
+
+### Events and listeners
 
 queue and background processing
 
