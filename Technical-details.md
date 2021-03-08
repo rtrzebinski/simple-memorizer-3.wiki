@@ -16,9 +16,13 @@ In order to run tests in parallel `paratestphp/paratest` is used. Command to run
 
 ### Structures and repositories
 
-In `App\Structures` namespace there are structures and repositories. Structures represents denormalised data fetched from the database, unlike arrays these have typed fields, which makes them easier to use and more IDE friendly. Repositories are executing SQL queries and returning results as structures or collections of structures.
+In `App\Structures` namespace there are structures and repositories. 
 
-This approach is faster than using models because typically a single query can produce data required for the entire UI page. This significantly increases loading speed. With Eloquent, even when using eager loading, execution time was way slower.
+Structures represent denormalised data fetched from the database. Unlike arrays these have typed fields, which makes them easier to use and more IDE friendly.
+
+Repositories are executing SQL queries and returning results as structures or collections of structures.
+
+This approach is faster than using models because typically a single query can produce data required for the entire view significantly increasing loading speed. With Eloquent - even using eager loading - total execution time is slower and number of queries bigger.
 
 ### Authenticated and guest user repositories
 
