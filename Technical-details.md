@@ -72,6 +72,19 @@ AuthenticatedUserLessonRepository::fetchAvailableUserLessons(): Collection
 
 Controller does not know which concrete version is used as it only has an interface injected. Actual binding is done in `App\Providers\StructuresServiceProvider` - it assigns specific repositories to interfaces based on whether user is authenticated or not.
 
+```
+        // UserLesson operations valid for all users
+        $this->app->bind(
+            AbstractUserLessonRepositoryInterface::class,
+            function () {
+                if (Auth::check()) {
+                    return new AuthenticatedUserLessonRepository(Auth::user());
+                }
+                return new GuestUserLessonRepository();
+            }
+        );
+```
+
 Some interfaces also are either prefixed with `AbstractUser` or `AuthenticatedUser`. This is because some operations make sense only for authenticated users while other can also be cone for guest users.
 
 For instance `AbstractUserLessonRepositoryInterface::fetchAvailableUserLessons(): Collection` will produce list of available lessons for guest or authenticated user - as described above, while `AuthenticatedUserLessonRepositoryInterface::fetchOwnedUserLessons(): Collection` only makes sense for a member (guest does not own anything).
