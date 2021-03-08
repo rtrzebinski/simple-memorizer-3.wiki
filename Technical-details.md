@@ -27,10 +27,12 @@ Configuration read from /Users/robert/projects/simple-memorizer-3/phpunit.xml
 ............................................................... 504 / 520 ( 96%)
 ................
 
-Time: 00:01.608, Memory: 10.00 MB
+Time: 00:01.554, Memory: 10.00 MB
 
-OK (520 tests, 2334 assertions)
+OK (520 tests, 2342 assertions)
 ```
+
+It takes around 1.5 seconds to run 520 tests in memory on a 8 core machine using 16 parallel processes.
 
 ### Structures and repositories
 
