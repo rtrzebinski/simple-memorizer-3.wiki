@@ -58,6 +58,14 @@ _^^ decrease probability with each good answer_
 
 - If none of above applied calculate number of points related to percent of good answer:
 
+```
+        if ($percentOfGoodAnswers == 100) {
+            return 1;
+        }
+
+        return (100 - $percentOfGoodAnswers);
+```
+
 For percent of good answer = 0 return `100 points`
 
 For percent of good answer = 100 return `1 point`
