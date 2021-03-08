@@ -14,6 +14,19 @@ Based on the above `App\Services\PointsCalculator` is calculating points for eve
 
 Points calculator is assigning each exercise a points value between 0 and 100. The more points the bigger chance for an exercise to be served next. 0 points meaning not possible to serve an exercise. 100 points exercise having 100 times bigger possibility to be served than 1 point exercise.
 
+The following conditions are checked in order:
+
+Exercise is new (never answered) -> 100 points
+
+^^ prioritises new exercises
+
+Both good and bad answers today + good was latest -> 0 points
+Just good answer today -> 0 points
+
+^^ prevents already well known exercise from being served same day again
+
+
+
 
 
 
