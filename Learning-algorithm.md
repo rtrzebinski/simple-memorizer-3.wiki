@@ -8,7 +8,7 @@ When an answer to a given question is registered the following happens:
 - number of good/bad answers today is increased by one
 - percent od good answers is updated
 
-These results are stored in `exercise_results` table that is connecting user with exercise.
+These results are stored in `exercise_results` pivot table that is connecting user with exercise.
 
 Based on the above `App\Services\PointsCalculator` is calculating points per each exercise in lesson that is being learnt.
 
