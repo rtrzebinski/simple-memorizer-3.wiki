@@ -114,3 +114,7 @@ Computed and stored by `App\Listeners\UpdateSubscribersCountOfLesson`.
 - `lessons.child_lessons_count`
 
 Computed and stored by `App\Listeners\UpdateChildLessonsCountOfLesson`.
+
+- `lesson_user.percent_of_good_answers`
+
+Computed and stored by `App\Listeners\UpdatePercentOfGoodAnswersOfLesson`.
