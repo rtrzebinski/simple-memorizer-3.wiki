@@ -54,7 +54,7 @@ Number of good answers = 3 -> `20 points`
 
 Number of good answers > 3 -> `1 points`
 
-_^^ decrease probability with increasing good answers_
+_^^ decrease probability with each good answer_
 
 - If none of above applied calculate number of points related to percent of good answer:
 
