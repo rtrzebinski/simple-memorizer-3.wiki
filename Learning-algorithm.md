@@ -83,3 +83,5 @@ _^^ prioritise less knows exercise over better known_
 ***
 
 Based on these points `LearningService::findUserExerciseToLearn()` will return one weighted random exercise to be presented to the user.
+
+User can then provide the answer and the cycle goes back again.
