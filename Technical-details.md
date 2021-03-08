@@ -91,7 +91,7 @@ For instance `AbstractUserLessonRepositoryInterface::fetchAvailableUserLessons()
 
 ## Events and listeners
 
-Application is heavily using Laravel events and listeners. Connection between these is configured in `App\Providers\EventServiceProvider`. This solution has several advantages:
+Application is heavily using Laravel events and listeners. Connection between these is configured in `App\Providers\EventServiceProvider`. This approach has several advantages:
 
 - listeners can be re-used for multiple events
 - smaller classes, easier to follow simple responsibility principle
