@@ -58,14 +58,18 @@ _^^ fixed numer of points for only good answers, decrease probability with incre
 
 - If none of above applied calculate number of points related to percent of good answer:
 
-```
-For percent of good answer = 0 return 100 points (maximum).
-For percent of good answer = 100 return 1 point (minimum).
-For percent of good answer = 20 return 80 points.
-For percent of good answer = 50 return 50 points.
-For percent of good answer = 90 return 10 points.
+For percent of good answer = 0 return `100 points`
+
+For percent of good answer = 100 return `1 point`
+
+For percent of good answer = 20 return `80 points`
+
+For percent of good answer = 50 return `50 points`
+
+For percent of good answer = 90 return `10 points`
+
 etc.
-```
+
 
 ***
 
