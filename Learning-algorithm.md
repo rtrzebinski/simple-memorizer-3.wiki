@@ -2,11 +2,22 @@
 
 The purpose of `App\Services\LearningService` service is to find next exercise to present to a user when he uses the application [learning mode](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Features#learning).
 
-It detects what is the best exercise to present to a user based on several factors:
+It detects what is the best exercise to present to a user based on several factors.
+
+When an answer to a given question is registered the following happens:
+
+- number of good/bad answers is increased by one
+- number of good/bad answers today is increased by one
+- percent od good answers is updated
+
+These results are stored in `exercise_results` table that is connecting user with exercise.
+
+Based on the above `App\Services\PointsCalculator` is calculating points per each exercise in lesson that is being learnt.
 
 
 
-storing user answers
+
+
 
 points calculation
 
