@@ -18,19 +18,19 @@ The following conditions are checked in order:
 
 ***
 
-- Check for answers today first
-
 **Exercise is new (never answered)** -> `100 points`
 
 _^^ prioritises new exercises_
 
+- Check for answers today
+
 **Both good and bad answers today + good was latest** -> `0 points`
 
-**Just good answer today** -> `0 points`
+**Only good answer today** -> `0 points`
 
 _^^ prevents already well known exercise from being served same day again_
 
-**Just bad answers today and:**
+**Only bad answers today and:**
 
 Number of bad answers >= config(max_exercise_bad_answers_per_day) -> `0 points`
 
@@ -43,6 +43,10 @@ Number of bad answers >= 3 -> `20 points`
 _^^ app has a limit of sensible max of bad answers per day to avoid too many repetitions, decrease probability with each bad answer_
 
 - No answers today - check for answers of just one type
+
+Only good answers exist, but none today and:
+
+
 
 
 
