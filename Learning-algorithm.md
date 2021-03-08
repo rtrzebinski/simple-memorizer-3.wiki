@@ -32,7 +32,7 @@ _^^ prevents already well known exercise from being served same day again_
 
 **Only bad answers today**
 
-Number of bad answers >= config(max_exercise_bad_answers_per_day) -> `0 points`
+Number of bad answers >= [config](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Config)(max_exercise_bad_answers_per_day) -> `0 points`
 
 Number of bad answers = 1 -> `80 points`
 
