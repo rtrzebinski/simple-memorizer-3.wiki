@@ -16,6 +16,10 @@ Points calculator is assigning each exercise a points value between 0 and 100. T
 
 The following conditions are checked in order:
 
+***
+
+- Check for answers today first
+
 **Exercise is new (never answered)** -> `100 points`
 
 _^^ prioritises new exercises_
@@ -38,7 +42,7 @@ Number of bad answers >= 3 -> `20 points`
 
 _^^ app has a limit of sensible max of bad answers per day to avoid too many repetitions, decrease probability with each bad answer_
 
-
+- No answers today - check for answers of just one type
 
 
 
