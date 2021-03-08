@@ -70,6 +70,7 @@ For percent of good answer = 90 return `10 points`
 
 etc.
 
+^^ prioritise less knows exercise over better known
 
 ***
 
