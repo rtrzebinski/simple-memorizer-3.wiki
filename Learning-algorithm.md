@@ -32,7 +32,7 @@ _^^ prevents already well known exercise from being served same day again_
 
 **Only bad answers today**
 
-Number of bad answers >= [config](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Config)(max_exercise_bad_answers_per_day) -> `0 points`
+Number of bad answers >= [config](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Config)(max_exercise_bad_answers_per_day) -> `0 points` (app has a limit of sensible max of bad answers per day to avoid too many repetitions)
 
 Number of bad answers = 1 -> `80 points`
 
@@ -40,7 +40,7 @@ Number of bad answers = 2 -> `50 points`
 
 Number of bad answers >= 3 -> `20 points`
 
-_^^ app has a limit of sensible max of bad answers per day to avoid too many repetitions, decrease probability with each bad answer_
+_^^ decrease probability with each bad answer_
 
 - No answers today - check for answers of just one type
 
@@ -54,7 +54,7 @@ Number of good answers = 3 -> `20 points`
 
 Number of good answers > 3 -> `1 points`
 
-_^^ fixed numer of points for only good answers, decrease probability with increasing good answers_
+_^^ decrease probability with increasing good answers_
 
 - If none of above applied calculate number of points related to percent of good answer:
 
