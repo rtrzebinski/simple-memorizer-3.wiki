@@ -16,25 +16,25 @@ Points calculator is assigning each exercise a points value between 0 and 100. T
 
 The following conditions are checked in order:
 
-- Exercise is new (never answered) -> 100 points
+- Exercise is new (never answered) -> `100 points`
 
 ^^ prioritises new exercises
 
-- Both good and bad answers today + good was latest -> 0 points
+- Both good and bad answers today + good was latest -> `0 points`
 
-- Just good answer today -> 0 points
+- Just good answer today -> `0 points`
 
 ^^ prevents already well known exercise from being served same day again
 
 - Just bad answers today and:
 
-`Number of bad answers >= config(max_exercise_bad_answers_per_day)` -> 0 points
+Number of bad answers >= config(max_exercise_bad_answers_per_day) -> `0 points`
 
-`Number of bad answers = 1` -> 80 points
+Number of bad answers = 1 -> `80 points`
 
-`Number of bad answers = 2` -> 50 points
+Number of bad answers = 2 -> `50 points`
 
-`Number of bad answers >= 3` -> 20 points
+Number of bad answers >= 3 -> `20 points`
 
 ^^ app has a limit of sensible max of bad answers per day to avoid too many repetitions,
 decrease probability with each bad answer
