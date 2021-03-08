@@ -51,7 +51,7 @@ In `App\Structures` namespace there are structures and repositories.
 
 Structures represent denormalised data fetched from the database - typically a result of query joining multiple tables. Unlike PHP arrays these have typed properties making them safer to use and more IDE friendly.
 
-Repositories are executing SQL queries and returning results as structures or collections of structures.
+Repositories are executing SQL queries and returning typed results - as structures or collections of structures.
 
 This approach is faster than using models because typically a single query can produce data required for the entire view significantly increasing loading speed. With Eloquent - even using eager loading - total execution time is slower and number of queries bigger.
 
