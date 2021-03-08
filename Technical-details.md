@@ -93,12 +93,24 @@ Examples of such data are:
 
 - `exercise_results.number_of_good_answers`, `number_of_good_answers.number_of_good_answers_today`, `number_of_good_answers.latest_good_answer`
 
-Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when good answer for a question is detected.
+Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise`.
 
 - `exercise_results.number_of_bad_answers`, `number_of_good_answers.number_of_bad_answers_today`, `number_of_good_answers.latest_bad_answer`
 
-Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise` when bad answer for a question is detected.
+Computed and stored by `App\Listeners\UpdateNumberOfGoodAnswersOfExercise`.
 
 - `exercise_results.percent_of_good_answers`
 
-Computed and stored by `App\Listeners\UpdatePercentOfGoodAnswersOfExerciseResult` when either good or bad answer for a question is detected.
+Computed and stored by `App\Listeners\UpdatePercentOfGoodAnswersOfExerciseResult`.
+
+- `lessons.exercises_count`
+
+Computed and stored by `App\Listeners\UpdateExercisesCountOfLesson`.
+
+- `lessons.subscribers_count`
+
+Computed and stored by `App\Listeners\UpdateSubscribersCountOfLesson`.
+
+- `lessons.child_lessons_count`
+
+Computed and stored by `App\Listeners\UpdateChildLessonsCountOfLesson`.
