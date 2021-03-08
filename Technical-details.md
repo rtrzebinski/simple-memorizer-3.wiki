@@ -102,7 +102,7 @@ Application is heavily using Laravel events and listeners. Connection between th
 
 Some data that could be computed on the fly is actually calculated in the background and cached in the database. The reason is to keep request latency as low as possible by limiting SQL queries scope.
 
-Examples of such data are:
+Examples of such data include:
 
 - `exercise_results.number_of_good_answers`, `number_of_good_answers.number_of_good_answers_today`, `number_of_good_answers.latest_good_answer`
 
