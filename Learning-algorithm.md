@@ -74,4 +74,4 @@ _^^ prioritise less knows exercise over better known_
 
 ***
 
-Based on these wages `LearningService::findUserExerciseToLearn()` will return one exercise to be presented to the user.
+Based on these points `LearningService::findUserExerciseToLearn()` will return one weighted random exercise to be presented to the user.
