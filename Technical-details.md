@@ -1,4 +1,4 @@
-### Efficiency
+## Efficiency
 
 Application is designed for high efficiency and minimal latency. As this is a hobby project I only wanted to use a single server with very limited resources to reduce the cost of it's maintenance while still providing a decent performance.
 
@@ -9,7 +9,7 @@ A lot of effort was taken into optimisation including:
 - learning algorithm with fast questions serving
 - efficient results caching
 
-### Testing
+## Testing
 
 Automated tests are divided into 3 groups / namespaces:
 
@@ -45,7 +45,7 @@ Time: 00:01.554, Memory: 10.00 MB
 OK (520 tests, 2342 assertions)
 ```
 
-### Structures and repositories
+## Structures and repositories
 
 In `App\Structures` namespace there are structures and repositories. 
 
@@ -76,7 +76,7 @@ Some interfaces also are either prefixed with `AbstractUser` or `AuthenticatedUs
 
 For instance `AbstractUserLessonRepositoryInterface::fetchAvailableUserLessons(): Collection` will produce list of available lessons for guest or authenticated user - as described above, while `AuthenticatedUserLessonRepositoryInterface::fetchOwnedUserLessons(): Collection` only makes sense for a member (guest does not own anything).
 
-### Events and listeners
+## Events and listeners
 
 Application is heavily using Laravel events and listeners. Connection between these is configured in `App\Providers\EventServiceProvider`. This solution has several advantages:
 
@@ -85,7 +85,7 @@ Application is heavily using Laravel events and listeners. Connection between th
 - less coupling between classes
 - operations not needing synchronous processing are run in the background using message queue making request processing faster
 
-### Database caching
+### Background caching or results
 
 Some numeric data that could be calculated on the fly is actually calculated in the background and cached in the database. The reason is to keep request latency as low as possible by simplifying SQL queries.
 
