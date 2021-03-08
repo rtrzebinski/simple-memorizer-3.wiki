@@ -3,8 +3,8 @@
 Automated tests are divided into 3 groups / namespaces:
 
 - Functional -> tests of entire feature flows / user stories
-- Integration -> tests involving multiple classes
-- Unit -> tests of given unit (class)
+- Integration -> tests involving multiple units and interactions between them
+- Unit -> isolated tests of a single unit
 
 SQLite database with `:memory:` connection type is used when a test needs to use DB. This significantly improved testing performance by eliminating I/O latency.
 
