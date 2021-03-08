@@ -47,6 +47,11 @@ For instance `AbstractUserLessonRepositoryInterface::fetchAvailableUserLessons()
 
 ### Events and listeners
 
-queue and background processing
+Application is heavily using Laravel events and listeners. Connection between these is configured in `App\Providers\EventServiceProvider`. This solution has several advantages:
 
-learning service
+- listeners can be re-used for multiple events
+- smaller classes, easier to follow simple responsibility principle
+- less coupling between classes
+- operations not needing synchronous processing are run in the background using message queue making request processing faster
+
+### Learning service
