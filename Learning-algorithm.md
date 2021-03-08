@@ -74,11 +74,3 @@ _^^ prioritise less knows exercise over better known_
 
 ***
 
-
-hiding exercise after good answer
-
-### Available config values
-
-
-
-number of bad answers allowed per day
