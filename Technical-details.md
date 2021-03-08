@@ -1,6 +1,6 @@
 ### Efficiency
 
-Application is designed for high efficiency and minimal latency. As a hobby project I only want to use a single server with very limited resources.
+Application is designed for high efficiency and minimal latency. As this is a hobby project I only wanted to use a single server with very limited resources to reduce the cost of it's maintenance, while still providing a decent performance.
 
 A lot of effort was taken into optimisation including:
 
