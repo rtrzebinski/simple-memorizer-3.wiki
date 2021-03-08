@@ -30,7 +30,7 @@ _^^ prioritises new exercises_
 
 _^^ prevents already well known exercise from being served same day again_
 
-**Only bad answers today and:**
+**Only bad answers today**
 
 Number of bad answers >= config(max_exercise_bad_answers_per_day) -> `0 points`
 
@@ -44,10 +44,17 @@ _^^ app has a limit of sensible max of bad answers per day to avoid too many rep
 
 - No answers today - check for answers of just one type
 
-Only good answers exist, but none today and:
+Only good answers:
 
+Number of good answers = 1 -> `80 points`
 
+Number of good answers = 2 -> `50 points`
 
+Number of good answers = 3 -> `20 points`
+
+Number of good answers > 3 -> `1 points`
+
+^^ fixed numer of points for only good answers, decrease probability with increasing good answers
 
 
 points calculation
