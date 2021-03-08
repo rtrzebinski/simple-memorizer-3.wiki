@@ -6,8 +6,8 @@ A lot of effort was taken into optimisation including:
 
 - minimising number of database queries
 - processing whatever possible in the background
-- efficient learning algorithm (questions serving)
-- caching
+- learning algorithm with fast questions serving
+- efficient caching
 
 ### Testing
 
