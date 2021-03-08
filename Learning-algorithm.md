@@ -1,6 +1,6 @@
 The purpose of `App\Services\LearningService` service is to find next exercise to present to a user when he uses the application [learning mode](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Features#learning).
 
-It detects what is the best exercise to present to a user based on several factors. It is shown to the user and he is giving either good or bad answer. Verifying the answer depends on the client which has access to both question and answer. In simple implementation is as simple as "good answer" and "bad answer" buttons making suitable call to the app.
+It detects what is the best exercise to present to a user based on several factors. Question is shown to the user and he is giving either good or bad answer. Verifying the answer depends on the client which has access to both question and answer. In simple implementation is as simple as "good answer" and "bad answer" buttons making suitable call to the app.
 
 When an answer to a given question is registered the following happens:
 
