@@ -40,6 +40,7 @@ $ source ~/.bash_profile
 ### Commands
 
 ```
+$ make help
 $ make start
 $ make test
 ```
