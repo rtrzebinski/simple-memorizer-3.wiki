@@ -1,6 +1,6 @@
-### macOS native
+# macOS native
 
-## Requirements
+### Requirements
 
 - PHP
 
@@ -23,4 +23,16 @@ $ brew install mysql@5.7
 $ brew services start mysql@5.7
 $ echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
 $ source ~/.bash_profile
+```
+
+### Run
+
+```
+$ ./start.sh
+```
+
+### Test
+
+```
+$ php artisan test --parallel
 ```
