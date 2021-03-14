@@ -5,6 +5,6 @@
 - PHP
 
 ```
-brew install php@80
+brew install php@8.0
 
 ```
