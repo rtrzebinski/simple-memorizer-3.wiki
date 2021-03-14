@@ -25,14 +25,13 @@ $ echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
 $ source ~/.bash_profile
 ```
 
-### Run
+### Commands
 
 ```
-$ ./start.sh
-```
-
-### Test
-
-```
-$ php artisan test --parallel
+simple-memorizer-3 $ make
+target                         help
+------                         ----
+help                           Show this help
+start                          create, migrate and seed db; install dependencies; run application
+test                           run tests in parallel
 ```
