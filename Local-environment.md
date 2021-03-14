@@ -28,10 +28,14 @@ $ source ~/.bash_profile
 ### Commands
 
 ```
-simple-memorizer-3 $ make
+$ make
 target                         help
 ------                         ----
 help                           Show this help
 start                          create, migrate and seed db; install dependencies; run application
 test                           run tests in parallel
+
+$ make start
+
+$ make test
 ```
