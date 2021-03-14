@@ -2,6 +2,7 @@ Welcome to Simple Memorizer documentation!
 
 #### Table of contents
 
+* [Config](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Config)
 * [Features](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Features)
 * [Learning algorithm](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Learning-algorithm)
 * [Local environment](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Local-environment)
