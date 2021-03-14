@@ -19,30 +19,24 @@ Automated tests are divided into 3 groups / namespaces:
 
 SQLite database with `:memory:` connection type is used when a test needs to use DB. This significantly improved testing performance by eliminating I/O latency.
 
-In order to run tests in parallel `paratestphp/paratest` is used.
-
-It takes around 1.5 seconds to run 520 tests in memory on a 8 core machine using 16 parallel processes.
+It takes less than 2 seconds to run 520 tests in memory on a 8 core machine.
 
 ```
-simple-memorizer-3 $ ./vendor/bin/paratest --runner SqliteRunner
-
-Running phpunit in 16 processes with /Users/robert/projects/simple-memorizer-3/vendor/phpunit/phpunit/phpunit
-
-Configuration read from /Users/robert/projects/simple-memorizer-3/phpunit.xml
-
-...............................................................  63 / 519 ( 12%)
-............................................................... 126 / 519 ( 24%)
-............................................................... 189 / 519 ( 36%)
-............................................................... 252 / 519 ( 48%)
+simple-memorizer-3 $ make test
+php artisan test --parallel
+...............................................................  63 / 520 ( 12%)
+............................................................... 126 / 520 ( 24%)
+............................................................... 189 / 520 ( 36%)
+............................................................... 252 / 520 ( 48%)
 ............................................................... 315 / 520 ( 60%)
 ............................................................... 378 / 520 ( 72%)
 ............................................................... 441 / 520 ( 84%)
 ............................................................... 504 / 520 ( 96%)
-................
+................                                                520 / 520 (100%)
 
-Time: 00:01.554, Memory: 10.00 MB
+Time: 00:01.834, Memory: 24.00 MB
 
-OK (520 tests, 2342 assertions)
+OK (520 tests, 2349 assertions)
 ```
 
 ## Structures and repositories
