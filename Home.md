@@ -1,4 +1,4 @@
-Welcome to Simple Memorizer documentation!
+Welcome to Simple Memorizer Web documentation!
 
 #### Table of contents
 
