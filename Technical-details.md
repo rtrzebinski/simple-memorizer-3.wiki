@@ -22,7 +22,7 @@ SQLite database with `:memory:` connection type is used when a test needs to use
 It takes less than 2 seconds to run 520 tests in memory on a 8 core machine.
 
 ```
-simple-memorizer-3 $ make test
+simple-memorizer-web $ make test
 php artisan test --parallel
 ...............................................................  63 / 520 ( 12%)
 ............................................................... 126 / 520 ( 24%)
