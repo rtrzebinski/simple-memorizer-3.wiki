@@ -36,7 +36,7 @@ Number of bad answers >= [config](https://github.com/rtrzebinski/simple-memorize
 
 If user never had good answer -> `200 points`
 
-_^^ prioritises new exercises that were already presented_
+_^^ prioritises new exercises that were already presented during current session_
 
 Number of bad answers = 1 -> `80 points`
 
