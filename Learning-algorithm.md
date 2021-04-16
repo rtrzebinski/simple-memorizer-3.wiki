@@ -12,7 +12,7 @@ These results are stored in `exercise_results` pivot table that is connecting us
 
 Based on the above `App\Services\PointsCalculator` is calculating points for every exercise in lesson being learnt.
 
-Points calculator is assigning each exercise a points value between 0 and 100. The more points the bigger chance for an exercise to be served next. 0 points meaning not possible to serve an exercise. 100 points exercise having 100 times bigger possibility to be served than 1 point exercise.
+Points calculator is assigning each exercise a points value between 0 and 200. The more points the bigger chance for an exercise to be served next. 0 points meaning not possible to serve an exercise. 200 points exercise having 100 times bigger possibility to be served than 1 point exercise.
 
 The following conditions are checked in order:
 
@@ -33,6 +33,10 @@ _^^ prevents already well known exercise from being served same day again_
 **Only bad answers today**
 
 Number of bad answers >= [config](https://github.com/rtrzebinski/simple-memorizer-3/wiki/Config)(max_exercise_bad_answers_per_day) -> `0 points` (app has a limit of sensible max of bad answers per day to avoid too many repetitions)
+
+If user never had good answer -> `200 points`
+
+_^^ prioritises new exercises that were already presented_
 
 Number of bad answers = 1 -> `80 points`
 
