@@ -33,7 +33,13 @@ $ brew install composer
 ```
 $ brew install mysql@5.7
 $ brew services start mysql@5.7
+
+// Intel
 $ echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
+
+// M1
+echo 'export PATH="/opt/homebrew/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
+
 $ source ~/.bash_profile
 ```
 
