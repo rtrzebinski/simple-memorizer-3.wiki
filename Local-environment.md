@@ -17,9 +17,9 @@ $ brew install git
 - PHP
 
 ```
-$ brew install php@8.0
+$ brew install php@8.1
 $ brew unlink php
-$ brew link --overwrite --force php@8.0
+$ brew link --overwrite --force php@8.1
 ```
 
 - composer
