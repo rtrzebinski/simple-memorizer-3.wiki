@@ -26,6 +26,7 @@ $ brew link --overwrite --force php@8.1
 
 ```
 $ brew install composer
+$ composer install
 ```
 
 - mysql
